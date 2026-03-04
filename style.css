@@ -1,0 +1,341 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  color: white;
+}
+.app-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+.accent {
+  color: #FF4E00;
+}
+
+h3{
+  margin-top: -10px;
+}
+body {
+  background: black;
+  overflow: hidden;
+}
+.r{
+  color: #FF4E00;
+}
+.name-accent {
+  color: #FF4E00;
+}
+
+/* 背景動画 */
+.bg-video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+   backdrop-filter: blur(2px);
+   background: rgba(0,0,0,0.15);
+  backdrop-filter: blur(4px);
+  padding: 8px;
+  border-radius: 4px;
+}
+
+
+hr{
+    margin-top: 150px;
+    width: 100%;
+    opacity: 0.6;
+}
+/* ロゴ */
+.logo-wrap {
+  position: fixed;
+  right: 80px;
+  top: 100px;
+}
+.logo-wrap {
+  position: fixed;
+  right: 80px;
+  top: 100px;
+  text-align: right;
+}
+.logo-wrap img {
+  margin-top: 190px;
+  margin-left: 0;
+  width: 80px;
+}
+.d{
+    font-size: 12px;
+    text-align: right;
+    margin-top: 5px;
+}
+.t{
+    margin-top: 20px;
+    margin-bottom: -30px;
+    opacity: 0.9;
+   
+}
+
+/* 言語 */
+.lang-switch {
+  position: fixed;
+  right: 100px;
+  top: 80px;
+  font-size: 12px;
+  cursor: pointer;
+  z-index: 9999;
+  user-select: none;
+}
+
+.lang-btn {
+  color: white;
+  transition: 0.2s ease;
+}
+
+.lang-btn.active {
+  color: #FF4E00;
+}
+
+.lang-btn:hover {
+  opacity: 0.7;
+}
+
+
+/* 左情報 */
+.left {
+  position: absolute;
+  top: 80px;
+  left: 80px;
+  width: 360px;
+  font-size: 12px;
+  line-height: 1.8;
+ 
+}
+
+.left h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  margin-top: 0px;
+}
+
+.profile {
+  margin-top: 80px;
+  opacity: 0.9;
+  font-weight: bold;
+}
+.q{
+  opacity: 0.7;
+}
+
+.skills {
+  margin-top: 30px;
+  opacity: 0.4;
+}
+.skills1{
+  margin-top: 0px;
+  opacity: 0.4;
+}
+
+  
+h2{
+  opacity: 0.7;
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 458px;
+  margin-top: 270px;
+}
+
+
+
+/* WORKS */
+.works {
+  
+  position: fixed;
+  top: 310px;
+  left: 53%;
+  transform: translateX(-50%);
+  width: 600px;
+ overflow-y: auto;
+  overscroll-behavior: contain;
+  height: calc(100vh - 350px); /* ← ここ追加 */
+}
+
+
+h2 {
+  position: relative;
+  z-index: 10;
+  position: fixed;
+  top: 10px;
+  z-index: 5;
+  margin-left: 380px;
+}
+
+/* 1行 */
+.work-row {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  margin: 22px 0;
+}
+
+/* 左メタ */
+.meta {
+  font-size: 10px;
+  opacity: 0.4;
+  line-height: 1.6;
+}
+
+/* 中央ライン */
+.line {
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 0 16px;
+}
+
+/* 作品名 */
+.title {
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.title:hover {
+  transform: translateX(10px);
+  opacity: 0.7;
+}
+.mail {
+  text-align: right;
+  margin-top: 40px;
+  font-size: 12px;
+}
+.mail a {
+  margin-left: 0;
+  
+}
+
+
+.mail a:hover {
+  color: #FF4E00;
+
+}
+
+/* =========================
+   📱 MOBILE RESPONSIVE
+   ========================= */
+@media screen and (max-width: 768px) {
+
+  body {
+    overflow-y: auto;
+  }
+
+  
+
+  /* 言語ボタン右上固定 */
+  .lang-switch {
+   position: relative;  /* fixed解除 */
+    top: -180px;
+     left: 400px;
+    margin: 20px 20px 0 0;
+  
+  }
+
+  /* ロゴ中央 */
+  .logo-wrap {
+    position: relative;
+    right: auto;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .logo-wrap img {
+    margin: 0 auto;
+    width: 70px;
+  }
+
+  .d {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .mail {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  /* 左カラム → 全幅に */
+  .left {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 90%;
+    margin: 40px auto;
+    font-size: 14px;
+  }
+
+  .left h1 {
+    font-size: 22px;
+    margin-top: 120px;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .profile {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .q{
+    text-align: center;
+  }
+  .skills {
+    margin-top: 40px;
+    opacity: 0.6;
+    
+  }
+
+  /* WORKS タイトル */
+  h2 {
+    position: relative;
+    top:30px;
+    margin: 60px auto 10px;
+    text-align: left;
+  }
+
+  /* WORKS リスト */
+  .works {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 90%;
+    margin: 0 auto 80px;
+    height: auto;        /* 高さ固定やめる */
+    overflow: visible;   /* 内部スクロールやめる */
+  }
+
+  .work-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    margin: 28px 0;
+  }
+
+  .meta {
+    font-size: 11px;
+  }
+
+  .line {
+    display: none;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}
